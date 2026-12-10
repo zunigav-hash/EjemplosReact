@@ -1,20 +1,18 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-
-export default function App() {
+import{View, Text} from 'react-native';
+export default function App(){
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <view>
+      <text>Mi perfil</text>
+      <br></br>
+      <view>
+      <text>Nombre: Matias Zuñiga</text>
+      <br></br>
+      <text>Edad: 16 años</text>
+      <br></br>
+      <text>Curso: Segundo de Bachillerato</text>
+      <br></br>
+      <text>Especialidad: Desarrollo de Software</text>
+      </view>
+    </view> 
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
